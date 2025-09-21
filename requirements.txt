@@ -19,5 +19,7 @@ structlog==25.4.0
 pandas==2.3.2
 langgraph==0.6.7
 ragas==0.3.4
-
+langchain-mcp-adapters
+mcp
+ddgs
 -e .
