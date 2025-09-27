@@ -20,3 +20,19 @@ llm:
     model_name: "gemini-2.0-flash"
     temperature: 0
     max_output_tokens: 2048
+
+# Job Recommendation System Configuration
+job_recommendation:
+  astra_db:
+    collection_name: "linkedin_jobs"
+  scraper:
+    max_pages: 5
+    delay_between_requests: 2
+    headless_mode: true
+    max_jobs_per_page: 25
+  retriever:
+    top_k: 15
+    score_threshold: 0.7
+  skills_analysis:
+    top_skills_count: 5
+    min_skill_frequency: 2

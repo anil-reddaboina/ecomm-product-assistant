@@ -1,0 +1,3 @@
+job_title,job_description,job_location,job_skills,job_salary,job_company,job_website,job_url,job_posted_date,job_posted_by,job_posted_by_url
+Senior Data Engineer,"We are looking for a Senior Data Engineer with experience in Python, SQL, and cloud platforms.","Berlin, Germany","Python, SQL, AWS, Spark, Airflow","$80,000 - $120,000",TechCorp GmbH,LinkedIn,https://linkedin.com/jobs/view/123456,2 days ago,TechCorp Recruiter,https://linkedin.com/in/techcorp-recruiter
+Data Scientist,Join our team as a Data Scientist working with machine learning and data analysis.,"Munich, Germany","Python, Machine Learning, TensorFlow, Pandas","$70,000 - $100,000",DataTech Solutions,LinkedIn,https://linkedin.com/jobs/view/123457,1 week ago,DataTech HR,https://linkedin.com/in/datatech-hr

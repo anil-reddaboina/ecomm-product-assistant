@@ -8,7 +8,14 @@ from langchain_core.messages import HumanMessage
 
 from workflow.agentic_rag_workflow import AgenticRAG
 
-app = FastAPI()
+# Import job recommendation routes
+import sys
+from pathlib import Path
+project_root = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(project_root))
+from job_recommendation.router.job_api import router as job_router
+
+app = FastAPI(title="E-commerce Product Assistant & Job Recommendation System")
 app.mount("/static", StaticFiles(directory="static"), name="static")
 templates = Jinja2Templates(directory="templates")
 
@@ -20,11 +27,18 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+# Include job recommendation routes
+app.include_router(job_router)
+
 # ---------- FastAPI Endpoints ----------
 @app.get("/", response_class=HTMLResponse)
 async def index(request: Request):
     return templates.TemplateResponse("chat.html", {"request": request})
 
+@app.get("/jobs", response_class=HTMLResponse)
+async def job_index(request: Request):
+    """Job recommendation system home page."""
+    return templates.TemplateResponse("job_chat.html", {"request": request})
 
 @app.post("/get", response_class=HTMLResponse)
 async def chat(msg: str = Form(...)):

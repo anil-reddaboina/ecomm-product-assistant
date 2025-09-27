@@ -22,4 +22,8 @@ ragas==0.3.4
 langchain-mcp-adapters
 mcp
 ddgs
+# Additional dependencies for LinkedIn job scraping
+requests==2.32.2
+fake-useragent==1.4.0
+webdriver-manager==4.0.1
 -e .

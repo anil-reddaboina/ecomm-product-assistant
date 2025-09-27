@@ -14,3 +14,4 @@ logs/
 list/
 help/
 .env
+.env copy
